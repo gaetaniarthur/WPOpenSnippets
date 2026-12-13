@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 284" width="1120" height="284" role="img" aria-labelledby="title">
+<title id="title">WP OpenSnippets. HTML, CSS and JavaScript for WordPress.</title>
+<rect width="1120" height="284" rx="18" fill="#131824"/>
+<g font-family="monospace">
+<text x="54" y="67" font-size="17" fill="#a6b4d4" letter-spacing="2">WP OPEN PLUGINS  /  04</text>
+<text x="50" y="153" font-size="58" font-weight="bold" fill="#fafaff"><tspan fill="#90a6ff">WP</tspan> OpenSnippets</text>
+<text x="54" y="218" font-size="23" fill="#e1e5f2">HTML · CSS · JavaScript</text>
+<path d="M696 43V241" stroke="#353e53"/>
+<g font-size="21" fill="#71809e"><text x="743" y="82">01</text><text x="743" y="125">02</text><text x="743" y="168">03</text><text x="743" y="211">04</text></g>
+<g font-size="22"><text x="807" y="82" fill="#91a7ff">.hello {</text><text x="834" y="125" fill="#e6e9f3">color: <tspan fill="#ffaf78">coral</tspan>;</text><text x="807" y="168" fill="#91a7ff">}</text><path d="M807 192h12v24h-12z" fill="#ffaf78"/></g>
+</g></svg>

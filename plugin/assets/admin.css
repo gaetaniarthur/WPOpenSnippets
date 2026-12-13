@@ -1,0 +1,59 @@
+/* WP OpenSnippets: painel (sem fonte, imagem ou biblioteca externa). */
+.csgs-trechos .csgs-cartao{background:#fff;border:1px solid #c3c4c7;border-radius:6px;padding:14px 18px;margin-top:16px}
+.csgs-trechos .csgs-cartao h2{margin:0 0 10px;font-size:15px}
+.csgs-trechos .csgs-mini{color:#646970;font-size:12px}
+.csgs-trechos .csgs-ok{color:#1a7f37;font-weight:600}
+.csgs-trechos .csgs-alerta{color:#b32d2e;font-weight:600}
+.csgs-trechos .csgs-lista{list-style:disc;margin-left:20px}
+.csgs-trechos .csgs-inline{display:inline}
+.csgs-trechos pre.csgs-codigo{background:#f6f7f7;border:1px solid #dcdcde;padding:8px;max-height:240px;overflow:auto;white-space:pre-wrap;word-break:break-all;font-size:12px}
+
+/* lista */
+.csgs-trechos .wp-list-table .column-status{width:110px}
+.csgs-trechos .wp-list-table .column-prioridade{width:80px}
+.csgs-trechos .wp-list-table .column-tipo{width:90px}
+.csgs-trechos .row-actions .button-link{font-size:13px;padding:0;color:#2271b1;text-decoration:none}
+.csgs-trechos .row-actions .button-link:hover{color:#135e96;text-decoration:underline}
+.csgs-trechos .row-actions .csgs-perigo{color:#b32d2e}
+.csgs-trechos .csgs-tipo{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:600;background:#f0f0f1}
+.csgs-trechos .csgs-tipo-html{background:#fcf0e3;color:#8a4b00}
+.csgs-trechos .csgs-tipo-css{background:#e5f0fa;color:#0a4b78}
+.csgs-trechos .csgs-tipo-js{background:#fcf9e8;color:#6d5d00}
+.csgs-trechos .csgs-selo-teste{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:600;background:#e7f5fe;color:#0a4b78;border:1px solid #72aee6}
+
+/* chave liga/desliga (como a do WPCode) */
+.csgs-chave{position:relative;width:38px;height:20px;border-radius:10px;border:0;background:#c3c4c7;cursor:pointer;vertical-align:middle;transition:background .15s;padding:0}
+.csgs-chave::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .15s}
+.csgs-chave.csgs-ligada{background:#2271b1}
+.csgs-chave.csgs-ligada::after{left:21px}
+.csgs-chave:focus-visible{outline:2px solid #2271b1;outline-offset:2px}
+
+/* editor */
+.csgs-editor-topo{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.csgs-editor-topo .csgs-titulo{flex:1 1 380px;font-size:20px;padding:6px 10px;line-height:1.3}
+.csgs-status{display:flex;border:1px solid #8c8f94;border-radius:4px;overflow:hidden;margin:0;padding:0}
+.csgs-status label{padding:6px 12px;cursor:pointer;background:#fff;border-right:1px solid #dcdcde;white-space:nowrap}
+.csgs-status label:last-child{border-right:0}
+.csgs-status input{position:absolute;opacity:0;pointer-events:none}
+.csgs-status label:has(input:checked).csgs-status-ativo{background:#1a7f37;color:#fff}
+.csgs-status label:has(input:checked).csgs-status-teste{background:#2271b1;color:#fff}
+.csgs-status label:has(input:checked).csgs-status-inativo{background:#646970;color:#fff}
+.csgs-status label:has(input:focus-visible){outline:2px solid #2271b1;outline-offset:-2px}
+.csgs-tipos{display:flex;gap:10px;flex-wrap:wrap;border:0;margin:0 0 10px;padding:0}
+.csgs-tipos legend{font-weight:600;margin-bottom:6px}
+.csgs-tipo-cartao{flex:1 1 200px;border:1px solid #c3c4c7;border-radius:6px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.csgs-tipo-cartao span{color:#646970;font-size:12px}
+.csgs-tipo-cartao:has(input:checked){border-color:#2271b1;box-shadow:0 0 0 1px #2271b1;background:#f0f6fc}
+.csgs-tipo-cartao input{margin:0 0 2px}
+.csgs-editor textarea#csgs-codigo{width:100%;min-height:320px;font-family:Consolas,Monaco,monospace;font-size:13px}
+.csgs-editor .CodeMirror{min-height:320px;height:auto;border:1px solid #dcdcde}
+.csgs-editor .CodeMirror-scroll{min-height:320px;max-height:70vh}
+.csgs-colunas{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.csgs-colunas .csgs-cartao{margin-top:16px}
+.csgs-trechos pre.csgs-codigo-inteiro{max-height:none}
+.csgs-trechos td.csgs-alerta-fundo{background:#fcf0f1}
+.csgs-trechos .csgs-barra-2fa{margin:8px 0}
+.csgs-trechos .csgs-2fa{width:9em;margin-right:6px}
+.csgs-editor .csgs-salvar{display:flex;gap:6px;align-items:center}
+.csgs-paginas{border:0;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 12px}
+.csgs-paginas legend{margin-bottom:4px}
